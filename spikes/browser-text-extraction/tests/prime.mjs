@@ -1,0 +1,33 @@
+import assert from 'node:assert/strict';
+import { resolve } from 'node:path';
+import { writeFile } from 'node:fs/promises';
+import { browser,fixtureServer,hover,lookupReady,until } from './browser.mjs';
+const [executable,profile,extension,dest]=process.argv.slice(2);
+if (!dest) throw new Error('Usage: node tests/prime.mjs BROWSER PROFILE INSTALL OUTPUT_JSON');
+const server=await fixtureServer();
+const b=await browser({executable,profile:resolve(profile),extension:resolve(extension)});
+try {
+  const fixture=await b.open(server.url);
+  await fixture.diagnostics();
+  await fixture.offline();
+  await hover(fixture,'#plain','overhead');
+  const before=await lookupReady(fixture,'overhead');
+  assert(before.status==='not-ready'||before.status==='found');
+  await fixture.close();
+  const options=await b.open(b.origin+'/options.html');
+  await until(()=>options.evaluate('Boolean(globalThis.textSpikeSetup)'));
+  const started=performance.now();
+  const imported=await options.evaluate('textSpikeSetup.importOnce()', {timeout:180000});
+  const importObservation={...imported,ms:performance.now()-started};
+  assert.equal(imported.count,1444995);
+  assert.equal(imported.imported,before.status==='not-ready');
+  await options.close();
+  const after=await b.open(server.url);
+  await after.diagnostics();
+  await after.offline();
+  await hover(after,'#rich','overhead');
+  const lookup=await lookupReady(after,'overhead');
+  assert.equal(lookup.status,'found');
+  assert.equal(lookup.context.sentence,'This approach introduces additional memory overhead, but improves overall throughput.');
+  await writeFile(dest,JSON.stringify({version:b.version.product,before,importObservation,lookup,errors:b.errors},null,2)+'\n');
+} finally {await b.close();server.close();}

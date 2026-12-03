@@ -1,0 +1,5 @@
+# License for derived Wiktionary data
+
+The English Wiktionary and Simple English Wiktionary community-text material in the corresponding derived dictionary artifacts is made available under Creative Commons Attribution–ShareAlike 4.0 International, subject to source-specific notices, compatible imported terms, and applicable exceptions. For each definition, the candidate's entry URL attributes the Wiktionary contributors. Ship the accompanying data notice, source metadata, and the relevant upstream attribution or notices with the dataset. [CC BY-SA 4.0 legal code](https://creativecommons.org/licenses/by-sa/4.0/legalcode) · [Wikimedia Terms of Use §7](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use#7._Licensing_of_Content)
+
+The upstream WordNet comparison is covered by [the Open English WordNet license](wordnet-license.md) and [the Princeton WordNet license](wordnet-wndb-license.txt). The scope of this file is dictionary data. The project owner determines the application source code license separately.

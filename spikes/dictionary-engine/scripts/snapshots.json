@@ -1,0 +1,26 @@
+{
+  "simple": {
+    "file": "simple.jsonl.gz",
+    "url": "https://kaikki.org/simplewiktionary/raw-wiktextract-data.jsonl.gz",
+    "dump": "2026-10-02",
+    "extracted": "2026-11-02",
+    "bytes": 4726754,
+    "sha256": "ddcd73f43d23daff9c38510e8f7a63c5a7262dc962f7cce85f105da4c418e79f"
+  },
+  "english": {
+    "file": "english.jsonl.gz",
+    "url": "https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz",
+    "dump": "2026-10-01",
+    "extracted": "2026-10-30",
+    "bytes": 3082476978,
+    "sha256": "5ff2c072f8099f2d2ce484bd6957bf179f046d2ad37bc36555edf8bb84cb5291"
+  },
+  "wordnet": {
+    "file": "wordnet.xml.gz",
+    "url": "https://github.com/globalwordnet/english-wordnet/releases/download/2025-edition/english-wordnet-2025.xml.gz",
+    "release": "2025-edition",
+    "published": "2025-12-31",
+    "bytes": 11363503,
+    "sha256": "9ca6d1dcb75f822fdd66617f7d9da48142ace38dd544d6ad5e2feca1674ad3fe"
+  }
+}

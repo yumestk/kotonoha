@@ -1,0 +1,15 @@
+{
+  "id": "D026",
+  "original": {
+    "pos": "noun",
+    "meaning": "a stream able to carry data in both directions",
+    "phase0Verdict": "miss"
+  },
+  "corrected": {
+    "pos": "adj",
+    "meaning": "bidirectional, able to carry data in both directions"
+  },
+  "sourceUrl": "https://nodejs.org/download/release/v22.22.0/docs/api/stream.html#class-streamduplex",
+  "rationale": "In the source phrase Duplex streams, the surface modifies streams to describe a stream with both readable and writable sides. The original expected noun gloss described the complete phrase, and the indexed adjective already explained the surface as used.",
+  "phase0CandidateSha256": "8413146babadf9b8c1c004007409f66e8fb83fbf1c8a4588149932e2b8f0144d"
+}

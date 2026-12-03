@@ -1,0 +1,19 @@
+{
+  "source": "english",
+  "snapshot": {
+    "file": "english.jsonl.gz",
+    "url": "https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz",
+    "dump": "2026-10-01",
+    "extracted": "2026-10-30",
+    "bytes": 3082476978,
+    "sha256": "5ff2c072f8099f2d2ce484bd6957bf179f046d2ad37bc36555edf8bb84cb5291"
+  },
+  "rawSha256": "5ff2c072f8099f2d2ce484bd6957bf179f046d2ad37bc36555edf8bb84cb5291",
+  "artifactSha256": "859130de3303af5dc63da52f8e0745b14fb18372617f367e3340263a80a94c4a",
+  "attribution": "English Wiktionary contributors",
+  "sourcePageBase": "https://en.wiktionary.org/wiki/",
+  "license": "CC-BY-SA-4.0",
+  "examplePolicy": "omit-unverified",
+  "exampleCount": 0,
+  "changes": "English selection, field projection, lexical filters and directed forms; original definitions retained."
+}

@@ -1,0 +1,20 @@
+/work/
+/data/
+**/dist/
+**/node_modules/
+**/__pycache__/
+*.part
+*.jsonl
+*.jsonl.gz
+*.xml.gz
+*.sqlite*
+.DS_Store
+
+# Local extension packaging artifacts
+*.crx
+*.pem
+
+# Local benchmark output. The release metadata pins the reproducible build.
+**/benchmark/results/*
+**/benchmark/results-r1/*
+!/spikes/dictionary-engine/benchmark/results-r1/english.metadata.json

@@ -1,0 +1,77 @@
+{
+  "asyncio": {
+    "url": "https://docs.python.org/3.14/library/asyncio-task.html",
+    "fetchedSha256": "01af79f446bff7cd18a466bf8abc1d6e0a6c6038c10b01a0ac5ce0cb96ce0959",
+    "downloadUrl": "https://raw.githubusercontent.com/python/cpython/v3.14.0/Doc/library/asyncio-task.rst"
+  },
+  "error": {
+    "url": "https://go.dev/blog/error-handling-and-go",
+    "fetchedSha256": "40ea8e0e2a74f05c40e5a10ac97cbae7612e0cad80f49bfd13d8fc7aaac49983",
+    "downloadUrl": "https://raw.githubusercontent.com/golang/website/master/_content/blog/error-handling-and-go.md"
+  },
+  "git": {
+    "url": "https://git-scm.com/docs/git-bisect/2.51.0",
+    "fetchedSha256": "74b730625ac973f339acdd9431ac86a621d5fa0204a3cec2853fd710c45e158b",
+    "downloadUrl": "https://raw.githubusercontent.com/git/git/v2.51.0/Documentation/git-bisect.adoc"
+  },
+  "http": {
+    "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+    "fetchedSha256": "21c1cdce6ab0e5509b04d84a28000836c7a087cf786efe6f04877ebfff47232a",
+    "downloadUrl": "https://www.rfc-editor.org/rfc/rfc9110.txt"
+  },
+  "issue": {
+    "url": "https://github.com/python/cpython/issues/90653",
+    "fetchedSha256": "6bc7c63bf0427bfc0ae8afd2774d4d9472b203820ab5517eaf99e0bd97af8c50",
+    "downloadUrl": "https://api.github.com/repos/python/cpython/issues/90653"
+  },
+  "issue2": {
+    "url": "https://github.com/python/cpython/pull/105187",
+    "fetchedSha256": "affc85f977f7f58775c4496e4aec92da02ed38e7a7ce469a84ce7ef36549dd95",
+    "downloadUrl": "https://api.github.com/repos/python/cpython/issues/105187"
+  },
+  "narrow": {
+    "url": "https://www.typescriptlang.org/docs/handbook/2/narrowing.html",
+    "fetchedSha256": "038b0a915c4b2e56a436e1a7115fd175096b63e165ae6e3c91c22429aca58c84",
+    "downloadUrl": "https://raw.githubusercontent.com/microsoft/TypeScript-website/v2/packages/documentation/copy/en/handbook-v2/Narrowing.md"
+  },
+  "npm": {
+    "url": "https://github.com/npm/cli/blob/v11.6.2/docs/lib/content/configuring-npm/package-json.md",
+    "fetchedSha256": "70828e9dd2b028a189f7af08b14ea99c0db2742b13067fb20d09f7583802b1c4",
+    "downloadUrl": "https://raw.githubusercontent.com/npm/cli/v11.6.2/docs/lib/content/configuring-npm/package-json.md"
+  },
+  "pipelines": {
+    "url": "https://go.dev/blog/pipelines",
+    "fetchedSha256": "709eaa1c2ecdef928fc0c34e7f8fd6affb924f474aa8c8f50465ea4166c725a3",
+    "downloadUrl": "https://raw.githubusercontent.com/golang/website/master/_content/blog/pipelines.md"
+  },
+  "pr2": {
+    "url": "https://github.com/python/cpython/pull/113824",
+    "fetchedSha256": "8a47abca268801dcc5b5e0ef3387835288e1358f40ed44cf251f34010e4a106b",
+    "downloadUrl": "https://api.github.com/repos/python/cpython/pulls/113824"
+  },
+  "race": {
+    "url": "https://go.dev/blog/race-detector",
+    "fetchedSha256": "579292d2e2a01d785d39b83a47e007906f4f7e55962c806e7194146ed842fde7",
+    "downloadUrl": "https://raw.githubusercontent.com/golang/website/master/_content/blog/race-detector.md"
+  },
+  "redis": {
+    "url": "https://github.com/redis/redis/blob/8.2.0/README.md",
+    "fetchedSha256": "c8aef400cebc57e2519dab41ecdbf257f9d1bf2025fc3df21ba9ec51ce856a95",
+    "downloadUrl": "https://raw.githubusercontent.com/redis/redis/8.2.0/README.md"
+  },
+  "ruff": {
+    "url": "https://github.com/astral-sh/ruff/blob/0.14.0/README.md",
+    "fetchedSha256": "a3cc1fd43de9c8de157275f2feea339926f6d214ec2575d051339372966712ae",
+    "downloadUrl": "https://raw.githubusercontent.com/astral-sh/ruff/0.14.0/README.md"
+  },
+  "stream": {
+    "url": "https://nodejs.org/download/release/v22.22.0/docs/api/stream.html",
+    "fetchedSha256": "11af24e59387bc2bbdbbb2c62bd30e57347fe23c354b9f5df2fa7b4c13afd9fd",
+    "downloadUrl": "https://raw.githubusercontent.com/nodejs/node/v22.22.0/doc/api/stream.md"
+  },
+  "worker": {
+    "url": "https://nodejs.org/download/release/v22.22.0/docs/api/worker_threads.html",
+    "fetchedSha256": "3e2a9e8a81eabf9616cc3d5a1cc5a50760d78c6f180423b833ce9dcc0ea4404a",
+    "downloadUrl": "https://raw.githubusercontent.com/nodejs/node/v22.22.0/doc/api/worker_threads.md"
+  }
+}

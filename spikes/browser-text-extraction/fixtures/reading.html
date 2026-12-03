@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>English reading fixture</title>
+<link rel="icon" href="data:,">
+<style>
+  body { margin: 24px; font: 18px/1.65 Georgia, serif; }
+  p, li, td, blockquote { max-width: 760px; }
+  #wrap { width: 245px; font: 20px/1.8 system-ui; }
+  #tiny { font: 13px/1.6 monospace; }
+  #at-edge { max-width: none; text-align: right; }
+  #near-bottom { margin-top: 900px; max-width: none; text-align: right; }
+  #oversized { overflow-wrap: anywhere; }
+  .clip { position:absolute; clip:rect(0,0,0,0); }
+  [data-host-skin] section, section { color: hotpink !important; width: 10px !important; }
+  [data-text-spike-popup] { font-size: 200px !important; }
+  article { border: 1px solid #666; margin: 10px 0; padding: 8px; }
+</style>
+<p id="plain">This approach introduces memory overhead. The next sentence is separate.</p>
+<p id="mixed">The service uses OAuth alongside HTTP/2 and Node.js.</p>
+<p id="punct">We don’t assume it’s done; use a fault-tolerant queue, please.</p>
+<p id="ascii">I don't think it's running.</p>
+<p id="morph">The team addressed the issue while the service was running.</p>
+<p id="rich">This approach introduces additional <strong>memory overhead</strong>, but improves <em>overall</em> throughput.</p>
+<p id="nested">The <a id="normal-link" href="#normal">connection <span>pool</span></a> uses a <code>bounded</code> queue.</p>
+<p id="split">A service can be <span>fault</span><strong>-tolerant</strong> in this design.</p>
+<p id="hidden-example">This buffer <span style="display:none">HIDDEN</span><span class="clip">CLIPPED</span><span aria-hidden="true">ARIA</span>is ready.</p>
+<p id="prior">This unrelated paragraph is here.</p>
+<p id="context">Check, e.g. Node.js v2.1 before editing config.json. Is it ready? Yes!</p>
+<p id="url">Read https://example.org/v2.3?q=cache now. Continue reading.</p>
+<p id="quotes">He asked, “Is the buffer ready?” Then he left.</p>
+<p id="repeat">A buffer may hold a buffer in this test.</p>
+<blockquote id="quote">A <em>thread</em> can use this queue.</blockquote>
+<ul><li id="list">A buffer remains available.<ul><li>Other hidden-by-boundary content.</li></ul></li></ul>
+<table><tbody><tr><td id="cell">The cache is ready.</td><td>Different cell.</td></tr></tbody></table>
+<p id="lines">Cache warming<br>Buffer state</p>
+<p id="wrap">A deliberately narrow paragraph wraps before the queue is ready.</p>
+<p id="tiny">A small cache remains.</p>
+<p id="selection">Can you <em>figure</em> <strong>out</strong> why? The case is “<em>out of the</em> box” now.</p>
+<p id="unknown">We tried the phrase zzzz from a made up list.</p>
+<p id="space">One <span>cache</span> next.</p>
+<input id="input" aria-label="Test field" value="cache">
+<textarea id="textarea">cache</textarea>
+<div id="editor" contenteditable="true">An editable cache.</div>
+<pre id="codeblock">A blocked cache sample</pre>
+<svg id="art" width="200" height="40"><text x="10" y="24">cache</text></svg>
+<div id="dynamic"><p id="changing">The buffer was inserted.</p></div>
+<p id="race">Sluggish response then a cache response.</p>
+<p id="at-edge">This is a thread.</p>
+<article data-testid="tweet" id="fake-post"><p>User handle excluded</p><a href="https://x.com/test/status/123"><time>now</time></a><div data-testid="tweetText" id="post-body">The buffer is ready<br>More later</div><div role="link"><div data-testid="tweetText" id="quoted-body">The quoted cache is ready.</div><a href="https://x.com/quote/status/124"><time>earlier</time></a></div><div role="group">3 likes</div></article>
+<article data-testid="tweet" id="fake-reply"><div data-testid="tweetText" id="reply-body">A reply mentions a thread.</div></article>
+<p id="oversized"></p>
+<p id="near-bottom">The final thread.</p>
+<script>document.querySelector('#oversized').textContent = 'cache '.repeat(130);</script>
+</html>

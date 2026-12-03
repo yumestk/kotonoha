@@ -1,0 +1,13 @@
+{
+  "name": "dictionary-engine-spike",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "benchmark": "node benchmark/browser.mjs",
+    "score": "python3 benchmark/score.py"
+  },
+  "devDependencies": { "playwright": "1.62.1", "typescript": "7.0.2" }
+}

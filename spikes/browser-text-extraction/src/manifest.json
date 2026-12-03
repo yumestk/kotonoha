@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Local Dictionary · Text Spike",
+  "version": "0.0.1",
+  "description": "Look up English text with the local dictionary.",
+  "minimum_chrome_version": "120",
+  "options_page": "options.html",
+  "action": { "default_title": "Open dictionary setup" },
+  "permissions": ["storage"],
+  "background": { "service_worker": "worker.js", "type": "module" },
+  "content_scripts": [{
+    "matches": ["https://github.com/*", "https://x.com/*", "https://www.x.com/*",
+      "https://go.dev/*", "https://developer.mozilla.org/*", "https://kubernetes.io/*",
+      "http://127.0.0.1/*", "http://localhost/*"],
+    "js": ["text.js", "content.js"],
+    "run_at": "document_idle"
+  }],
+  "content_security_policy": { "extension_pages": "script-src 'self'; object-src 'none'; connect-src 'self'" }
+}

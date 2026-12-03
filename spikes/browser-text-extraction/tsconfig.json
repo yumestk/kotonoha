@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ES2022",
+    "strict": true,
+    "noEmitOnError": true,
+    "rootDir": "src",
+    "lib": ["ES2022", "ES2022.Intl", "DOM", "DOM.Iterable"]
+  },
+  "files": ["src/text.ts", "src/content.ts"]
+}
